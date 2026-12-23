@@ -1,0 +1,34 @@
+{
+  "mode": "offline-simulated (memory-policy isolation; live run replays same suites on real Meko + real LLM)",
+  "stale_forgetting": {
+    "price_accuracy": {
+      "governed": 1,
+      "naive": 0.5
+    },
+    "changed_products": 10,
+    "expired_promo_governed_abstains": 1,
+    "expired_promo_naive_still_quotes": 1
+  },
+  "correction_propagation": {
+    "governed_other_agents_correct": 1,
+    "per_agent_other_agents_correct": 0,
+    "people": 5
+  },
+  "conflict_quarantine": {
+    "conflicts": 10,
+    "governed_conflict_detection": 1,
+    "governed_answered_while_unresolved": 0,
+    "naive_answered_while_unresolved": 1,
+    "governed_accuracy_after_resolution": 1
+  },
+  "abstention": {
+    "known_queries": 20,
+    "unknown_queries": 10,
+    "near_miss_queries": 10,
+    "governed_known_accuracy": 1,
+    "governed_unknown_abstention": 1,
+    "governed_near_miss_abstention": 0.9,
+    "naive_unknown_fabrication": 1,
+    "naive_near_miss_quotes_wrong_item": 1
+  }
+}

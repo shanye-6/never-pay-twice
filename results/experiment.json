@@ -1,0 +1,140 @@
+{
+  "mode": "offline-simulated (context-strategy isolation; live run swaps in real LLM + live Meko, same tasks/metrics)",
+  "tasks": 25,
+  "facts": 60,
+  "conditions": [
+    {
+      "condition": "stuffing",
+      "tasks": 25,
+      "accuracy": 1,
+      "tokens_per_task": 34602.6,
+      "amortized_tokens_per_task": 34602.6,
+      "total_tokens_incl_writes": 865065,
+      "write_tokens": 0,
+      "tokens_ci95": [
+        34602.3,
+        34603.0
+      ]
+    },
+    {
+      "condition": "stuffing_compact",
+      "tasks": 25,
+      "accuracy": 1,
+      "tokens_per_task": 921.6,
+      "amortized_tokens_per_task": 921.6,
+      "total_tokens_incl_writes": 23040,
+      "write_tokens": 0,
+      "tokens_ci95": [
+        921.3,
+        922.0
+      ]
+    },
+    {
+      "condition": "truncation",
+      "tasks": 25,
+      "accuracy": 0.08,
+      "tokens_per_task": 3562.6,
+      "amortized_tokens_per_task": 3562.6,
+      "total_tokens_incl_writes": 89065,
+      "write_tokens": 0,
+      "tokens_ci95": [
+        3562.3,
+        3563.0
+      ]
+    },
+    {
+      "condition": "per_agent",
+      "tasks": 25,
+      "accuracy": 0.24,
+      "tokens_per_task": 265.8,
+      "amortized_tokens_per_task": 265.8,
+      "total_tokens_incl_writes": 6646,
+      "write_tokens": 0,
+      "tokens_ci95": [
+        194.1,
+        345.1
+      ]
+    },
+    {
+      "condition": "meko_shared",
+      "tasks": 25,
+      "accuracy": 1,
+      "tokens_per_task": 56.6,
+      "amortized_tokens_per_task": 92.0,
+      "total_tokens_incl_writes": 2301,
+      "write_tokens": 885,
+      "tokens_ci95": [
+        52.6,
+        60.2
+      ]
+    }
+  ],
+  "headline": {
+    "basis": "amortized tokens/task incl. one-time write costs",
+    "meko_amortized_tokens_per_task": 92.0,
+    "meko_retrieval_only_tokens_per_task": 56.6,
+    "baseline_tokens_per_task": 921.6,
+    "token_reduction_pct": 90.0,
+    "accuracy_stuffing": 1,
+    "accuracy_meko": 1
+  },
+  "ablation_k": [
+    {
+      "k": 1,
+      "accuracy": 1,
+      "tokens_per_task": 23.4,
+      "amortized_tokens_per_task": 58.8
+    },
+    {
+      "k": 2,
+      "accuracy": 1,
+      "tokens_per_task": 42.5,
+      "amortized_tokens_per_task": 77.9
+    },
+    {
+      "k": 3,
+      "accuracy": 1,
+      "tokens_per_task": 56.6,
+      "amortized_tokens_per_task": 92.0
+    },
+    {
+      "k": 5,
+      "accuracy": 1,
+      "tokens_per_task": 86.5,
+      "amortized_tokens_per_task": 121.9
+    },
+    {
+      "k": 8,
+      "accuracy": 1,
+      "tokens_per_task": 134.4,
+      "amortized_tokens_per_task": 169.8
+    }
+  ],
+  "scaling": [
+    {
+      "history_facts": 25,
+      "stuffing": 21769.6,
+      "meko_shared": 71.4
+    },
+    {
+      "history_facts": 50,
+      "stuffing": 30935.6,
+      "meko_shared": 86.0
+    },
+    {
+      "history_facts": 100,
+      "stuffing": 49272.6,
+      "meko_shared": 116.1
+    },
+    {
+      "history_facts": 200,
+      "stuffing": 85966.6,
+      "meko_shared": 176.1
+    },
+    {
+      "history_facts": 400,
+      "stuffing": 159366.6,
+      "meko_shared": 296.1
+    }
+  ]
+}
