@@ -1,0 +1,7 @@
+# Runtime: chart generation in src/experiment.py and src/governance.py.
+# Everything else (including the live Meko MCP client) uses only the
+# Python standard library.
+matplotlib>=3.6
+
+# Dev / test runner (tests/ are plain pytest-style functions).
+pytest>=7.0
