@@ -1,0 +1,338 @@
+{
+  "datapacks_before": [
+    {
+      "created_at": "2026-12-25T02:40:09.789058Z",
+      "updated_at": "2026-12-25T02:40:09.789058Z",
+      "datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8",
+      "datapack_name": "never-pay-twice",
+      "grant": "owner",
+      "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+      "created_by_agent_id": "meko_agent",
+      "datapack_owner_name": "\u91ce \u5c71",
+      "datapack_owner_email_id": "xuanli518@gmail.com"
+    }
+  ],
+  "ensure_datapack": {
+    "created_at": "2026-12-25T02:40:09.789058Z",
+    "updated_at": "2026-12-25T02:40:09.789058Z",
+    "datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8",
+    "datapack_name": "never-pay-twice",
+    "grant": "owner",
+    "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+    "created_by_agent_id": "meko_agent",
+    "datapack_owner_name": "\u91ce \u5c71",
+    "datapack_owner_email_id": "xuanli518@gmail.com"
+  },
+  "datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8",
+  "conversation": {
+    "id": "3e2ca60923e6472d8bbdcbecbe666bab",
+    "agent_id": "researcher",
+    "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+    "app_id": null,
+    "run_id": null,
+    "title": "never-pay-twice live smoke",
+    "metadata": {},
+    "created_at": "2026-12-25T02:41:05.738510+00:00",
+    "updated_at": "2026-12-25T02:41:05.738510+00:00"
+  },
+  "weak_search": {
+    "raw": {
+      "results": {
+        "knowledge_base": [],
+        "memory": [
+          {
+            "id": "8d434c5d-172f-4aaa-9058-e2c3c5c8be4e",
+            "memory": "The Aurora Pour-Over Coffee Set costs $49 and is in stock at the central warehouse as of 2026-12-23.",
+            "hash": "dae280145a917cd7377d7aa580f8c9bd",
+            "metadata": {
+              "key": "price:Aurora Pour-Over Coffee Set",
+              "value": "$49 in stock",
+              "meko_datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8"
+            },
+            "score": 0.4428080189506775,
+            "created_at": "2026-12-25T02:40:46.576215+00:00",
+            "updated_at": "2026-12-25T02:40:46.576215+00:00",
+            "raw_similarity_score": 0.8703989166926988,
+            "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+            "agent_id": "researcher",
+            "run_id": "c4a6ef52f7dd46e597f29a0a282e39f5",
+            "role": "user"
+          }
+        ],
+        "conversation": {
+          "hits": [],
+          "thread": []
+        }
+      },
+      "token_savings": {
+        "total_tokens": 10000,
+        "memory": {
+          "tokens_sent": 200,
+          "tokens_saved": 9800
+        },
+        "tokens_saved": 9800
+      },
+      "match_quality": "high",
+      "agent_hint": "Strong match: use these results to answer."
+    },
+    "tokens": 238
+  },
+  "memory_add": {
+    "results": [
+      {
+        "id": "ef901970-1276-4fa4-9341-df5a94982c2d",
+        "memory": "The Aurora Pour-Over Coffee Set costs $49 and is in stock at the central warehouse as of 2026-12-23.",
+        "event": "ADD",
+        "actor_id": null,
+        "role": "user"
+      }
+    ]
+  },
+  "memory_search": {
+    "results": [
+      {
+        "id": "8d434c5d-172f-4aaa-9058-e2c3c5c8be4e",
+        "memory": "The Aurora Pour-Over Coffee Set costs $49 and is in stock at the central warehouse as of 2026-12-23.",
+        "hash": "dae280145a917cd7377d7aa580f8c9bd",
+        "metadata": {
+          "key": "price:Aurora Pour-Over Coffee Set",
+          "value": "$49 in stock",
+          "meko_datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8"
+        },
+        "score": 0.4428080189506775,
+        "created_at": "2026-12-25T02:40:46.576215+00:00",
+        "updated_at": "2026-12-25T02:40:46.576215+00:00",
+        "raw_similarity_score": 0.8703989166926988,
+        "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+        "agent_id": "researcher",
+        "run_id": "c4a6ef52f7dd46e597f29a0a282e39f5",
+        "role": "user"
+      },
+      {
+        "id": "ef901970-1276-4fa4-9341-df5a94982c2d",
+        "memory": "The Aurora Pour-Over Coffee Set costs $49 and is in stock at the central warehouse as of 2026-12-23.",
+        "hash": "dae280145a917cd7377d7aa580f8c9bd",
+        "metadata": {
+          "key": "price:Aurora Pour-Over Coffee Set",
+          "value": "$49 in stock",
+          "meko_datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8"
+        },
+        "score": 0.4423076682109323,
+        "created_at": "2026-12-25T02:41:09.792142+00:00",
+        "updated_at": "2026-12-25T02:41:09.792142+00:00",
+        "raw_similarity_score": 0.8693982152132084,
+        "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+        "agent_id": "researcher",
+        "run_id": "3e2ca60923e6472d8bbdcbecbe666bab",
+        "role": "user"
+      }
+    ]
+  },
+  "context_search_after": {
+    "raw": {
+      "results": {
+        "knowledge_base": [],
+        "memory": [
+          {
+            "id": "8d434c5d-172f-4aaa-9058-e2c3c5c8be4e",
+            "memory": "The Aurora Pour-Over Coffee Set costs $49 and is in stock at the central warehouse as of 2026-12-23.",
+            "hash": "dae280145a917cd7377d7aa580f8c9bd",
+            "metadata": {
+              "key": "price:Aurora Pour-Over Coffee Set",
+              "value": "$49 in stock",
+              "meko_datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8"
+            },
+            "score": 0.4428080189506775,
+            "created_at": "2026-12-25T02:40:46.576215+00:00",
+            "updated_at": "2026-12-25T02:40:46.576215+00:00",
+            "raw_similarity_score": 0.8703989166926988,
+            "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+            "agent_id": "researcher",
+            "run_id": "c4a6ef52f7dd46e597f29a0a282e39f5",
+            "role": "user"
+          },
+          {
+            "id": "ef901970-1276-4fa4-9341-df5a94982c2d",
+            "memory": "The Aurora Pour-Over Coffee Set costs $49 and is in stock at the central warehouse as of 2026-12-23.",
+            "hash": "dae280145a917cd7377d7aa580f8c9bd",
+            "metadata": {
+              "key": "price:Aurora Pour-Over Coffee Set",
+              "value": "$49 in stock",
+              "meko_datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8"
+            },
+            "score": 0.4423076682109323,
+            "created_at": "2026-12-25T02:41:09.792142+00:00",
+            "updated_at": "2026-12-25T02:41:09.792142+00:00",
+            "raw_similarity_score": 0.8693982152132084,
+            "user_id": "03eccc2e-c9ef-49c9-9ce7-88a16dae8591",
+            "agent_id": "researcher",
+            "run_id": "3e2ca60923e6472d8bbdcbecbe666bab",
+            "role": "user"
+          }
+        ],
+        "conversation": {
+          "hits": [],
+          "thread": []
+        }
+      },
+      "token_savings": {
+        "total_tokens": 10000,
+        "memory": {
+          "tokens_sent": 400,
+          "tokens_saved": 9600
+        },
+        "tokens_saved": 9600
+      },
+      "match_quality": "high",
+      "agent_hint": "Strong match: use these results to answer."
+    },
+    "tokens": 404
+  },
+  "promote": {
+    "inserted_ids": [
+      "ef901970-1276-4fa4-9341-df5a94982c2d"
+    ],
+    "updated_ids": [],
+    "not_found_ids": []
+  },
+  "selflearning_status": {
+    "datapack_id": "ea3010bb-9fae-4a6a-a9e8-3070cb90f5f8",
+    "window": {
+      "from": "2026-12-12T00:00:00Z",
+      "to": "2026-12-26T00:00:00Z"
+    },
+    "quality": {
+      "pct": 25,
+      "potential_pct": 100,
+      "searches": 4,
+      "high": 1
+    },
+    "todos": [
+      {
+        "id": "add_content",
+        "group": "setup",
+        "state": "done",
+        "title": "Add your first document or memory",
+        "why": "Searches need something to find. Upload a document or add a memory so your agents have context to search.",
+        "searches": 0,
+        "points": 0,
+        "shortfall": [],
+        "examples": []
+      },
+      {
+        "id": "first_searches",
+        "group": "setup",
+        "state": "done",
+        "title": "Run your first searches from an agent",
+        "why": "The list can only tell you what to fix once agents have searched. Connect an agent and run a few searches.",
+        "searches": 0,
+        "points": 0,
+        "shortfall": [],
+        "examples": []
+      },
+      {
+        "id": "add_context",
+        "group": "improve",
+        "state": "todo",
+        "title": "Add context for 3 searches that found little or nothing",
+        "why": "These searches found little or nothing, usually because the datapack does not cover the topic yet. Add a memory or a document that answers them, then re-run them to check.",
+        "searches": 3,
+        "points": 75,
+        "shortfall": [
+          {
+            "field": "category",
+            "op": "eq",
+            "value": "coverage"
+          }
+        ],
+        "examples": [
+          {
+            "log_id": "b0264ffc-1dd9-4534-9681-c92648e34ba3",
+            "label": "How much does the Aurora Pour-Over Coffee Set cost and is it in stock?",
+            "detail": "nothing matched",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "id": "save_test_prompts",
+        "group": "maintain",
+        "state": "todo",
+        "title": "Save a search as a test prompt",
+        "why": "A saved search can be replayed after you add context, so you can see whether the fix worked.",
+        "searches": 3,
+        "points": 0,
+        "shortfall": [
+          {
+            "field": "band",
+            "op": "in",
+            "value": [
+              "mid",
+              "low"
+            ]
+          }
+        ],
+        "examples": []
+      }
+    ],
+    "open_fixes": [
+      "add_context"
+    ],
+    "breakdown": {
+      "totals": {
+        "avg_score": 0.8704,
+        "avg_elapsed_ms": 1247.8,
+        "searches": 4,
+        "zero_results": 3
+      },
+      "by_band": {
+        "high": 1,
+        "mid": 0,
+        "low": 3
+      },
+      "by_category": [
+        {
+          "category": "coverage",
+          "count": 3
+        }
+      ],
+      "by_reason": [
+        {
+          "reason": "nothing_matched",
+          "category": "coverage",
+          "sub_types": [
+            {
+              "sub_type": "memory",
+              "count": 3
+            }
+          ],
+          "count": 3
+        }
+      ]
+    },
+    "history": [
+      {
+        "id": "first_searches",
+        "kind": "completed",
+        "title": "Run your first searches from an agent",
+        "completed_at": "2026-12-25T02:40:49.683977Z"
+      },
+      {
+        "id": "add_content",
+        "kind": "completed",
+        "title": "Add your first document or memory",
+        "completed_at": "2026-12-25T02:40:49.674962Z"
+      }
+    ],
+    "hint": "Read the searches behind a to-do with selflearning_shortfalls(todo_id=...), fix with memory_add or knowledgebase_upload_document, then check it with selflearning_verify."
+  },
+  "verify": {
+    "outcome": "improved",
+    "before_band": "low",
+    "after_band": "high",
+    "after_best_score": 0.8704,
+    "query": "How much does the Aurora Pour-Over Coffee Set cost and is it in stock?",
+    "hint": "The fix helped.",
+    "verified_at": "2026-12-25"
+  }
+}

@@ -1,0 +1,945 @@
+{
+  "mode": "live: real Meko Cloud MCP + Gemini gemini-3.5-flash-lite, 3 rounds fresh datapack each, 25 tasks/round, 60 facts, k=3; prompt tokens from API usage, write tokens estimated len/4 amortized",
+  "rounds": [
+    {
+      "round": 1,
+      "datapack": "npt-live-r1-f201db",
+      "datapack_id": "738329d4-3727-40dc-a795-fcfc48ec7ecb",
+      "write_tokens_est": 885,
+      "stuffing_compact": {
+        "accuracy": 1,
+        "prompt_tokens_per_task": 1030.6,
+        "amortized_per_task": 1030.6,
+        "rows": [
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "costs $27 and is in stock"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "$45 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $79 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $42 and is out of stock until January"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "tech, gift budget $120"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $24 and is out of stock until January"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $56 and is in stock"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Price: $33, Stock: in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $29 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $48 and is in stock"
+          },
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "costs $89 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "outdoor, gift budget $80"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "costs $72 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "loves tea, gift budget $120"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "costs $110 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "costs $35 and is in stock"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Costs $95 and is out of stock until January"
+          },
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $49 and is out of stock until January"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "Costs $31 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "mom loves garden, gift budget $80"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $22 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $64 and is out of stock until January"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Price: $18, Stock: in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $38 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "coffee, gift budget $110"
+          }
+        ]
+      },
+      "meko_shared": {
+        "accuracy": 0.8,
+        "prompt_tokens_per_task": 87.7,
+        "amortized_per_task": 123.1,
+        "rows": [
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $27, Stock: In stock"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$45, in stock"
+          },
+          {
+            "tokens": 86,
+            "correct": true,
+            "recall": true,
+            "ans": "$79, in stock"
+          },
+          {
+            "tokens": 85,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $42, Stock: Out of stock until January"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$24, out of stock until January"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "$56, in stock"
+          },
+          {
+            "tokens": 94,
+            "correct": true,
+            "recall": true,
+            "ans": "$33, in stock"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$29, in stock"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $48, In stock"
+          },
+          {
+            "tokens": 97,
+            "correct": true,
+            "recall": true,
+            "ans": "$89, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 89,
+            "correct": true,
+            "recall": true,
+            "ans": "$72, in stock"
+          },
+          {
+            "tokens": 71,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 91,
+            "correct": true,
+            "recall": true,
+            "ans": "$110, in stock"
+          },
+          {
+            "tokens": 87,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $35, In stock"
+          },
+          {
+            "tokens": 95,
+            "correct": true,
+            "recall": true,
+            "ans": "$95, out of stock until January"
+          },
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$49, out of stock until January"
+          },
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$31, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $22, In stock"
+          },
+          {
+            "tokens": 93,
+            "correct": true,
+            "recall": true,
+            "ans": "$64, out of stock until January"
+          },
+          {
+            "tokens": 93,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $18, In stock"
+          },
+          {
+            "tokens": 95,
+            "correct": true,
+            "recall": true,
+            "ans": "$38, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          }
+        ],
+        "retrieval_recall": 0.8
+      }
+    },
+    {
+      "round": 2,
+      "datapack": "npt-live-r2-b1e0d0",
+      "datapack_id": "b711f49b-9516-43c1-b94c-31a9805b12e6",
+      "write_tokens_est": 885,
+      "stuffing_compact": {
+        "accuracy": 1,
+        "prompt_tokens_per_task": 1030.6,
+        "amortized_per_task": 1030.6,
+        "rows": [
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $27 and is in stock"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "Costs $45 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "$79 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $42 and is out of stock until January"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "tech, gift budget $120"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $24 and is out of stock until January"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Desk Lamp Halo costs $56 and is in stock"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Costs $33 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "$29 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Yoga Mat Cork costs $48 and is in stock"
+          },
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $89 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "outdoor, gift budget $80"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "costs $72 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "tea, gift budget $120"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "$110 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $35 and is in stock"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "costs $95 and is out of stock until January"
+          },
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $49 and is out of stock until January"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "Costs $31 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "loves garden, gift budget $80"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $22 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $64 and is out of stock until January"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Sketchbook A4 Pack costs $18 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $38 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "loves coffee, gift budget $110"
+          }
+        ]
+      },
+      "meko_shared": {
+        "accuracy": 0.8,
+        "prompt_tokens_per_task": 87.7,
+        "amortized_per_task": 123.1,
+        "rows": [
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$27, in stock"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$45, in stock"
+          },
+          {
+            "tokens": 86,
+            "correct": true,
+            "recall": true,
+            "ans": "$79, in stock"
+          },
+          {
+            "tokens": 85,
+            "correct": true,
+            "recall": true,
+            "ans": "$42, out of stock until January"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$24, out of stock until January"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "$56, in stock"
+          },
+          {
+            "tokens": 94,
+            "correct": true,
+            "recall": true,
+            "ans": "$33, in stock"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$29, in stock"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $48, In stock"
+          },
+          {
+            "tokens": 97,
+            "correct": true,
+            "recall": true,
+            "ans": "$89, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 89,
+            "correct": true,
+            "recall": true,
+            "ans": "$72, in stock"
+          },
+          {
+            "tokens": 71,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 91,
+            "correct": true,
+            "recall": true,
+            "ans": "$110, in stock"
+          },
+          {
+            "tokens": 87,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $35, In stock"
+          },
+          {
+            "tokens": 95,
+            "correct": true,
+            "recall": true,
+            "ans": "$95, out of stock until January"
+          },
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $49, Stock: Out of stock until January"
+          },
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$31, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "$22, in stock"
+          },
+          {
+            "tokens": 93,
+            "correct": true,
+            "recall": true,
+            "ans": "$64, out of stock until January"
+          },
+          {
+            "tokens": 93,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $18, In stock"
+          },
+          {
+            "tokens": 95,
+            "correct": true,
+            "recall": true,
+            "ans": "$38, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          }
+        ],
+        "retrieval_recall": 0.8
+      }
+    },
+    {
+      "round": 3,
+      "datapack": "npt-live-r3-3a8901",
+      "datapack_id": "d5578fac-71d2-4c18-91d6-36d772fe66b0",
+      "write_tokens_est": 885,
+      "stuffing_compact": {
+        "accuracy": 1,
+        "prompt_tokens_per_task": 1030.6,
+        "amortized_per_task": 1030.6,
+        "rows": [
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $27 and is in stock"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "$45 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Bluetooth Speaker Pico costs $79 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $42 and is out of stock until January"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "tech, gift budget $120"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $24 and is out of stock until January"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Desk Lamp Halo costs $56 and is in stock"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Costs $33 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $29 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $48 and is in stock"
+          },
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $89 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "outdoor, gift budget $80"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "costs $72 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "tea, gift budget $120"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "Costs $110 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "$35 and is in stock"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "costs $95 and is out of stock until January"
+          },
+          {
+            "tokens": 1033,
+            "correct": true,
+            "ans": "Costs $49 and is out of stock until January"
+          },
+          {
+            "tokens": 1031,
+            "correct": true,
+            "ans": "$31 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "loves garden, gift budget $80"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Resistance Band Set costs $22 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "Costs $64 and is out of stock until January"
+          },
+          {
+            "tokens": 1032,
+            "correct": true,
+            "ans": "Sketchbook A4 Pack costs $18 and is in stock"
+          },
+          {
+            "tokens": 1030,
+            "correct": true,
+            "ans": "$38 and is in stock"
+          },
+          {
+            "tokens": 1029,
+            "correct": true,
+            "ans": "loves coffee, gift budget $110"
+          }
+        ]
+      },
+      "meko_shared": {
+        "accuracy": 0.8,
+        "prompt_tokens_per_task": 87.7,
+        "amortized_per_task": 123.1,
+        "rows": [
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$27, in stock"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$45, in stock"
+          },
+          {
+            "tokens": 86,
+            "correct": true,
+            "recall": true,
+            "ans": "$79, in stock"
+          },
+          {
+            "tokens": 85,
+            "correct": true,
+            "recall": true,
+            "ans": "Costs $42, out of stock until January."
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$24, out of stock until January"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "$56, in stock"
+          },
+          {
+            "tokens": 94,
+            "correct": true,
+            "recall": true,
+            "ans": "$33, in stock"
+          },
+          {
+            "tokens": 92,
+            "correct": true,
+            "recall": true,
+            "ans": "$29, in stock"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $48, In stock"
+          },
+          {
+            "tokens": 97,
+            "correct": true,
+            "recall": true,
+            "ans": "$89, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 89,
+            "correct": true,
+            "recall": true,
+            "ans": "$72, in stock"
+          },
+          {
+            "tokens": 71,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 91,
+            "correct": true,
+            "recall": true,
+            "ans": "$110, in stock"
+          },
+          {
+            "tokens": 87,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $35, In stock"
+          },
+          {
+            "tokens": 95,
+            "correct": true,
+            "recall": true,
+            "ans": "$95, out of stock until January"
+          },
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$49, out of stock until January"
+          },
+          {
+            "tokens": 96,
+            "correct": true,
+            "recall": true,
+            "ans": "$31, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          },
+          {
+            "tokens": 88,
+            "correct": true,
+            "recall": true,
+            "ans": "$22, in stock"
+          },
+          {
+            "tokens": 93,
+            "correct": true,
+            "recall": true,
+            "ans": "$64, out of stock until January"
+          },
+          {
+            "tokens": 93,
+            "correct": true,
+            "recall": true,
+            "ans": "Price: $18, In stock"
+          },
+          {
+            "tokens": 95,
+            "correct": true,
+            "recall": true,
+            "ans": "$38, in stock"
+          },
+          {
+            "tokens": 72,
+            "correct": false,
+            "recall": false,
+            "ans": "UNKNOWN"
+          }
+        ],
+        "retrieval_recall": 0.8
+      }
+    }
+  ],
+  "aggregate": {
+    "stuffing_compact": {
+      "accuracy_mean": 1,
+      "amortized_mean": 1030.6,
+      "amortized_sd": 0.0
+    },
+    "meko_shared": {
+      "accuracy_mean": 0.8,
+      "amortized_mean": 123.1,
+      "amortized_sd": 0.0,
+      "recall_mean": 0.8
+    },
+    "token_reduction_pct": 88.1
+  },
+  "governance": [
+    {
+      "round": 1,
+      "datapack": "npt-gov-r1-5ddccd",
+      "correction_propagates": true,
+      "correction_ans": "$55",
+      "expired_not_quoted": true,
+      "conflict_both_surfaced": true,
+      "conflict_gate_abstains": true,
+      "unknown_match_quality": "low",
+      "unknown_hits": 3,
+      "unknown_abstains": true
+    },
+    {
+      "round": 2,
+      "datapack": "npt-gov-r2-80f90b",
+      "correction_propagates": true,
+      "correction_ans": "$55",
+      "expired_not_quoted": true,
+      "conflict_both_surfaced": true,
+      "conflict_gate_abstains": true,
+      "unknown_match_quality": "low",
+      "unknown_hits": 3,
+      "unknown_abstains": true
+    },
+    {
+      "round": 3,
+      "datapack": "npt-gov-r3-59e527",
+      "correction_propagates": true,
+      "correction_ans": "$55",
+      "expired_not_quoted": true,
+      "conflict_both_surfaced": true,
+      "conflict_gate_abstains": true,
+      "unknown_match_quality": "low",
+      "unknown_hits": 3,
+      "unknown_abstains": true
+    }
+  ]
+}
