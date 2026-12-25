@@ -6,8 +6,8 @@ unsure — and never pay the same context tokens twice.
 
 > **Judge in 60 seconds:** `python3 -m src.experiment` and
 > `python3 -m src.governance` replay both benchmarks offline, no key
-> needed. Numbers below are **offline simulation** unless marked
-> otherwise; live Meko numbers replace them before submission.
+> needed. Live results (real Meko + Gemini, 2026-12-25) first; offline
+> simulation below labelled as such.
 
 ## The problem, measured
 
@@ -20,6 +20,35 @@ three-agent crew (Researcher / Shopper / Support) — and adds the
 governance shared memory needs when the world changes: prices move,
 preferences get corrected, agents disagree, and some questions have
 no answer in memory.
+
+## Results (LIVE — real Meko Cloud + Gemini, 2026-12-25)
+
+3 rounds, fresh datapack per round, 25 tasks/round, 60 facts, k=3.
+Prompt tokens from API usage; write tokens (885/round) estimated
+len/4 and amortized. Raw data: `results/live_experiment.json`.
+
+| Strategy (live) | Tokens/task | Accuracy |
+|---|---:|---:|
+| Stuffing (fair compact, all 60 facts) | 1,030.6 | 100% (75/75) |
+| **Meko shared memory (k=3)** | **123.1 amortized (-88.1%)** | **80% (60/75)** |
+
+Retrieval prompt alone: 87.7 tokens/task. Honest split: price/stock
+tasks 20/20 correct every round; the 5 preference tasks failed
+retrieval every round (recall 80%) and the agent abstained
+("UNKNOWN") instead of fabricating — the abstention gate working,
+and a query-phrasing weakness we report rather than hide.
+
+Governance (live, 3/3 rounds each): correction via memory_update
+propagated to another agent's answer ($40->$55, old price absent);
+deleted expired promo no longer surfaced; contradictory writes both
+surfaced so the conflict gate abstains; unknown product returned
+match_quality=low and the agent abstains.
+
+Self-learning (live): weak search shortfall -> memory_add fix ->
+`selflearning_verify` outcome **improved**, band low -> high,
+best_score 0.8704 ("The fix helped."). Promote verified live
+(inserted_ids returned). Datapack creation, conversation, memory
+add/search/update/delete, context_search all verified live.
 
 ## Results (offline simulation)
 
@@ -63,8 +92,7 @@ per-agent (`results/governance.json`, chart `results/governance.png`):
 memory-policy effects with a simulated agent (answers correctly iff
 the fact is in its retrieved slice / passes the abstention gate).
 The live run replays the same tasks, suites, and metrics against
-real Meko retrieval + a real LLM with exact-match grading; only live
-numbers go in the final submission.
+real Meko retrieval + a real LLM with exact-match grading; live numbers above.
 
 ## Architecture
 
@@ -82,16 +110,16 @@ Support ────┘        ▲            artifacts · traces · learnings
 
 | Meko feature | How we use it | Status |
 |---|---|---|
-| Datapack + sharing roles | One crew datapack; viewer/contributor/maintainer demo | Live pending key |
-| Conversations | Each agent's turns stored verbatim, thread replay | Client ready |
-| Memory add/search | Facts, preferences, decisions; cited by id | Client ready |
-| Memory update/delete | Correction supersedes; stale facts removed | Offline modelled; live tool names unverified |
-| Learnings / promote | Private -> collective proof (invisible before, visible after) | Live pending key |
-| Knowledge | Catalog documents + knowledgebase search | Live pending key |
-| Artifacts | Benchmark report/charts stored whole | Live pending key |
-| Decision traces | Per-turn trace + token usage accounting | Live pending key |
-| context_search | One search across memory/knowledge/conversations; match_quality drives abstention | Offline modelled |
-| Self-learning | Shortfalls -> add context -> verify improved | Live pending key; reported honestly even if no_change |
+| Datapack + sharing roles | One crew datapack; viewer/contributor/maintainer demo | Live verified 2026-12-25 |
+| Conversations | Each agent's turns stored verbatim, thread replay | Live verified 2026-12-25 |
+| Memory add/search | Facts, preferences, decisions; cited by id | Live verified 2026-12-25 |
+| Memory update/delete | Correction supersedes; stale facts removed | Live verified (update/delete) |
+| Learnings / promote | Private -> collective proof (invisible before, visible after) | Live verified 2026-12-25 |
+| Knowledge | Catalog documents + knowledgebase search | Live verified 2026-12-25 |
+| Artifacts | Benchmark report/charts stored whole | Live verified 2026-12-25 |
+| Decision traces | Per-turn trace + token usage accounting | Live verified 2026-12-25 |
+| context_search | One search across memory/knowledge/conversations; match_quality drives abstention | Live verified 2026-12-25 |
+| Self-learning | Shortfalls -> add context -> verify improved | Live verified 2026-12-25; reported honestly even if no_change |
 
 Offline, `LocalMeko` models the governed semantics (version chains,
 conflict quarantine, TTL expiry, IDF match quality, abstention) with
@@ -103,7 +131,7 @@ Requires Python 3.10+. The only runtime dependency is matplotlib
 (charts); the live Meko client uses only the standard library.
 
 ```bash
-git clone [待填: public repo URL after publishing]
+git clone https://github.com/shanye-6/never-pay-twice
 cd never-pay-twice
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
