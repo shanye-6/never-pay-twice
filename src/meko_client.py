@@ -402,7 +402,8 @@ class LiveMeko:
         meta = {k: v for k, v in (("key", key), ("value", value),
                                   ("ttl_days", ttl_days)) if v is not None}
         if meta:
-            args["metadata"] = meta
+            # Live server schema: metadata is a string (verified 2026-12-25).
+            args["metadata"] = json.dumps(meta)
         return self.call("memory_add", args)
 
     def memory_search(self, query, limit=5, agent=""):

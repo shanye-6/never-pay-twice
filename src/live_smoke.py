@@ -37,8 +37,11 @@ def main():
     out["context_search_after"] = m.context_search(QUERY)
     mem_id = None
     if isinstance(out["memory_add"], dict):
+        # Live shape (verified 2026-12-25): {"results": [{"id": ...}]}
+        results = out["memory_add"].get("results") or []
         mem_id = (out["memory_add"].get("id")
-                  or out["memory_add"].get("memory_id"))
+                  or out["memory_add"].get("memory_id")
+                  or (results[0].get("id") if results else None))
     out["promote"] = m.memory_promote(mem_id) if mem_id else "no memory id"
     out["selflearning_status"] = m.selflearning_status()
     status = out["selflearning_status"]
